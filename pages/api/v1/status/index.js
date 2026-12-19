@@ -1,6 +1,6 @@
 import database from "infra/database.js";
 
-async function status(request, response) {
+export default async function status(request, response) {
   const updateAt = new Date().toISOString();
   const databaseName = process.env.POSTGRES_DB;
   //aqui eu vou querer retornar a versão meu banco de dados.
@@ -31,4 +31,3 @@ async function status(request, response) {
     },
   });
 }
-export default status;
