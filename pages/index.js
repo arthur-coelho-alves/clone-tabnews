@@ -2,7 +2,7 @@ function Home() {
   return (
     <h1>
       Olá, me chamo Arthur, e estou gostando muito de fazer as coisas com o
-      react.
+      react e javaScript.
     </h1>
   );
 }
